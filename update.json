@@ -1,1 +1,7 @@
-{"apkUrl":"https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/v3.2/GrabadoraProCompany-3.2.apk","notas":"Actualizaciones automáticas desde GitHub: la aplicación avisa cuando hay una versión nueva y permite descargarla e instalarla.","versionCode":23,"versionName":"3.2"}
+{
+  "versionCode": 23,
+  "versionName": "3.2",
+  "apkUrl": "https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.2/GrabadoraProCompany-3.2.apk",
+  "sha256": "57d1a1f75794c1110d387440578977b693c38c85449b9ab018ff354ade0a9cbb",
+  "notes": "Actualizaciones automáticas desde GitHub: la aplicación avisa cuando hay una versión nueva y permite descargarla e instalarla."
+}
