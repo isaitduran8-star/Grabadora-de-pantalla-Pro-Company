@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "apkUrl": "https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.2/GrabadoraProCompany-3.2.apk",
-  "sha256": "57d1a1f75794c1110d387440578977b693c38c85449b9ab018ff354ade0a9cbb",
-  "notes": "Actualizaciones automáticas desde GitHub: la aplicación avisa cuando hay una versión nueva y permite descargarla e instalarla."
+  "versionCode": 24,
+  "versionName": "3.3",
+  "apkUrl": "https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.3/GrabadoraProCompany-3.3.apk",
+  "sha256": "7db3a642bd2cbe3be560c405faec855ee5424315b2f3ebd64aeef55aef4e6f90",
+  "notes": "Nueva opción Recortar grabación en el gestor: elige inicio y fin en minutos y segundos y se guarda una copia recortada sin modificar la original."
 }
