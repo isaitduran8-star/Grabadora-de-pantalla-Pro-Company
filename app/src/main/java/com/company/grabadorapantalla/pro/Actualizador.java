@@ -58,7 +58,7 @@ public final class Actualizador {
                 long versionRemota = datos.getLong("versionCode");
                 String versionNombre = datos.optString("versionName", "");
                 String urlApk = datos.getString("apkUrl");
-                String notas = datos.optString("notas", "");
+                String notas = datos.optString("notes", datos.optString("notas", ""));
                 long versionLocal = versionLocal(activity);
                 activity.runOnUiThread(() -> {
                     if (activity.isFinishing()) return;
