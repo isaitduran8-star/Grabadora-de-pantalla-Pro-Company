@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "apkUrl": "https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.3/GrabadoraProCompany-3.3.apk",
-  "sha256": "7db3a642bd2cbe3be560c405faec855ee5424315b2f3ebd64aeef55aef4e6f90",
-  "notes": "Nueva opción Recortar grabación en el gestor: elige inicio y fin en minutos y segundos y se guarda una copia recortada sin modificar la original."
+  "versionCode": 25,
+  "versionName": "3.4",
+  "apkUrl": "https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.4/GrabadoraProCompany-3.4.apk",
+  "sha256": "d96f7bd9af6b2fe72422d240d4393f333a756264dd6f92116f77099ba368e2b2",
+  "notes": "Mejoras de accesibilidad: los anuncios de estado ya no se duplican en Android 16, los deslizadores de volumen anuncian su nombre y el porcentaje real, y las listas desplegables anuncian el nombre del ajuste junto con su valor."
 }
