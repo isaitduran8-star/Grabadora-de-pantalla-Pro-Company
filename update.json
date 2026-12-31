@@ -1,7 +1,1 @@
-{
-  "versionCode": 25,
-  "versionName": "3.4",
-  "apkUrl": "https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.4/GrabadoraProCompany-3.4.apk",
-  "sha256": "d96f7bd9af6b2fe72422d240d4393f333a756264dd6f92116f77099ba368e2b2",
-  "notes": "Mejoras de accesibilidad: los anuncios de estado ya no se duplican en Android 16, los deslizadores de volumen anuncian su nombre y el porcentaje real, y las listas desplegables anuncian el nombre del ajuste junto con su valor."
-}
+{"versionCode":26,"versionName":"3.5","apkUrl":"https://github.com/isaitduran8-star/Grabadora-de-pantalla-Pro-Company/releases/download/3.5/GrabadoraProCompany-3.5.apk","sha256":"e92a0523944116990945a3322f62186721eec893dc8bd44d07bbf15ada420d90","notes":"Grabadora de pantalla Pro Company 3.5: sonidos al iniciar grabación, cerrar apartados y presionar botones, con dos temas, por el canal multimedia."}
